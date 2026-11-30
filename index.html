@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إشارة المرور الذكية</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;700&amp;family=Lalezar&amp;display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#FFFAF0}
+a{color:#5A2BE0}a:hover{color:#3D1BA8}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.tag{display:inline-block;padding:6px 16px;border:3px solid #1D0F3A;border-radius:999px;font-weight:700;font-size:15px;background:#FFD21F;color:#1D0F3A;box-shadow:3px 3px 0 #1D0F3A}
+.h2{font-family:'Lalezar',sans-serif;font-weight:400;font-size:clamp(34px,4.4vw,56px);line-height:1.25;margin:18px 0 14px;color:#1D0F3A}
+.lead{font-size:20px;line-height:1.85;color:#51416F;margin:0;max-width:820px}
+.row{display:flex;flex-wrap:wrap;gap:22px;margin-top:40px}
+.stk{flex:1 1 250px;border:3px solid #1D0F3A;border-radius:22px;padding:26px;box-sizing:border-box;box-shadow:6px 6px 0 #1D0F3A;background:#FFFFFF;color:#1D0F3A}
+.stk h3{font-family:'Lalezar',sans-serif;font-weight:400;font-size:26px;line-height:1.3;margin:10px 0 6px}
+.stk p{margin:0;font-size:17px;line-height:1.8}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:18px;padding:13px 28px;border:3px solid #1D0F3A;border-radius:14px;box-shadow:4px 4px 0 #1D0F3A}
+.big{font-family:'Lalezar',sans-serif;font-size:56px;line-height:1.1}
+.lamp{width:92px;height:92px;border-radius:50%;opacity:.2;animation:cyc 6s infinite}
+@keyframes cyc{0%,30%{opacity:1;box-shadow:0 0 60px currentColor}36%,100%{opacity:.2;box-shadow:none}}
+@media (prefers-reduced-motion:reduce){.lamp{animation:none;opacity:1}}
+td,th{padding:16px 18px;border-bottom:2px solid #1D0F3A;text-align:right;font-size:17px;line-height:1.6}
+.nav a{color:#FFFAF0;text-decoration:none;font-weight:700;font-size:16px;padding:8px 4px}
+.nav a:hover{color:#FFD21F}
+.chip{padding:10px 16px;border:3px solid #1D0F3A;border-radius:12px;font-weight:700;font-size:16px;background:#FFFFFF;color:#1D0F3A}
+</style>
+</head>
+<body>
+<div dir="rtl" style="font-family: 'Baloo Bhaijaan 2', system-ui, sans-serif; color: #1D0F3A; background: #FFFAF0">
+
+<header style="background: #1D0F3A">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; padding-bottom: 14px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<span aria-hidden="true" style="display: flex; flex-direction: column; gap: 4px; background: #07031A; padding: 6px; border-radius: 9px; border: 2px solid #FFD21F"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF3D8B"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #FFD21F"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #19E68C"></span></span>
+<span style="color: #FFFAF0; font-family: 'Lalezar', sans-serif; font-size: 26px">إشارة ذكية</span>
+</a>
+<nav class="nav" aria-label="أقسام الموقع" style="display: flex; flex-wrap: wrap; gap: 6px 18px">
+<a href="#citizen">لك كمواطن</a>
+<a href="#how">كيف يعمل</a>
+<a href="#ambulance">الإسعاف</a>
+<a href="#numbers">الأرقام</a>
+<a href="#masar">تطبيق مسار</a>
+<a href="#compare">لماذا نحن</a>
+<a href="#palestine">لماذا فلسطين</a>
+<a href="#faq">أسئلة</a>
+</nav>
+</div>
+</header>
+
+<section id="top" style="background: #1D0F3A; color: #FFFAF0; overflow: hidden">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px; padding-top: 80px; padding-bottom: 96px">
+<div style="flex: 999 1 540px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px">
+<span class="tag">مشروع طلابي فلسطيني</span>
+<span class="tag" style="background: #19D3B4">Arduino · Raspberry Pi · كاميرا USB</span>
+</div>
+<h1 style="margin: 0 0 22px; font-family: 'Lalezar', sans-serif; font-weight: 400; font-size: clamp(46px, 7vw, 92px); line-height: 1.15">إشارة مرور تقرأ الطريق <span style="color: #FFD21F">قبل أن تتغيّر</span></h1>
+<p style="margin: 0 0 34px; font-size: 21px; line-height: 1.85; color: #E9DDFF; max-width: 660px">تعطي الأخضر للاتجاه الأكثر ازدحاماً، ولا تترك أي شارع ينتظر بلا نهاية، وتفتح الطريق لسيارة الإسعاف بعد إيقاف السير المتعارض بأمان.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 34px">
+<a class="btn" href="#how" style="background: #FFD21F; color: #1D0F3A">كيف يعمل؟</a>
+<a class="btn" href="#masar" style="background: #FF3D8B; color: #1D0F3A">تطبيق مسار</a>
+</div>
+<div style="display: flex; gap: 14px; align-items: flex-start; max-width: 660px; padding: 18px 20px; border: 3px solid #19D3B4; border-radius: 18px; background: #2A1A52">
+<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#19D3B4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"></path><path d="M7 15h10"></path></svg>
+<p style="margin: 0; font-size: 17px; line-height: 1.75"><strong style="color: #19D3B4">مُجرَّب في بيئة عملية:</strong> النظام يعمل على مجسّم تقاطع في بيئة تجريبية، ولم يُطبَّق على أرض الواقع بعد.</p>
+</div>
+</div>
+<div aria-hidden="true" style="flex: 1 1 240px; display: flex; justify-content: center">
+<div style="display: flex; flex-direction: column; align-items: center; transform: rotate(-4deg)">
+<div style="background: #07031A; border: 4px solid #FFD21F; border-radius: 34px; padding: 24px; display: flex; flex-direction: column; gap: 18px; box-shadow: 10px 10px 0 #FF3D8B">
+<span class="lamp" style="background: #FF3D8B; color: #FF3D8B; animation-delay: 0s"></span>
+<span class="lamp" style="background: #FFD21F; color: #FFD21F; animation-delay: 4s"></span>
+<span class="lamp" style="background: #19E68C; color: #19E68C; animation-delay: 2s"></span>
+</div>
+<span style="width: 16px; height: 80px; background: #FFD21F"></span>
+<span style="margin-top: 16px; padding: 8px 16px; border-radius: 999px; background: #19E68C; color: #1D0F3A; font-weight: 700; font-size: 16px">الشمال: 3 سيارات · أخضر 14 ث</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="citizen" style="padding: 96px 0">
+<div class="wrap">
+<span class="tag">لك كمواطن</span>
+<h2 class="h2">ماذا يتغيّر في يومك؟</h2>
+<p class="lead">الإشارة التقليدية تعمل بساعة ثابتة، حتى لو لم تكن هناك سيارة واحدة في الاتجاه الآخر. إشارتنا ترى الطابور الحقيقي وتوزّع الوقت حسبه.</p>
+<div class="row">
+<div class="stk" style="background: #FFD21F"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D0F3A" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><h3>لا انتظار أمام شارع فارغ</h3><p>إذا فرغ الاتجاه الأخضر تنتقل الإشارة مبكراً لمن ينتظر.</p></div>
+<div class="stk" style="background: #19D3B4"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D0F3A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l4 4 10-10"></path></svg><h3>دورك مضمون</h3><p>حتى لو كان شارعك هادئاً، لانتظارك حدّ أقصى لا يتجاوزه.</p></div>
+<div class="stk" style="background: #FFD1E3"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D0F3A" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg><h3>طريق أسرع للإسعاف</h3><p>عند اقتراب سيارة إسعاف تتحول الإشارات خطوة خطوة وبأمان لتفتح لها الطريق.</p></div>
+<div class="stk" style="background: #C9A6FF"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D0F3A" stroke-width="2.4" stroke-linecap="round"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"></path><path d="M5 19l7-7"></path></svg><h3>وقود وتلوث أقل</h3><p>توقف أقل يعني محركات تعمل في مكانها لوقت أقل.</p></div>
+</div>
+</div>
+</section>
+
+<section id="how" style="padding: 96px 0; background: #5A2BE0; color: #FFFFFF; border-top: 4px solid #1D0F3A; border-bottom: 4px solid #1D0F3A">
+<div class="wrap">
+<span class="tag" style="background: #19E68C">المرحلة الأولى</span>
+<h2 class="h2" style="color: #FFFFFF">كيف يعمل النظام؟</h2>
+<p class="lead" style="color: #EDE4FF">ثلاثة حساسات على كل مسار تقيس طول الطابور، ووحدة تحكّم Arduino تقرّر من يمرّ ولكم من الوقت.</p>
+<div class="row">
+<div class="stk"><span class="big" style="color: #FF3D8B">1</span><h3>الحساسات تقيس الطابور</h3><p>قريب ومتوسط وبعيد: كلما غُطّي حساس أبعد، كان الطابور أطول (مستوى 0 إلى 3).</p></div>
+<div class="stk"><span class="big" style="color: #5A2BE0">2</span><h3>المتحكّم يحسب النقاط</h3><p>النقاط = الازدحام + مدة الانتظار. الأعلى نقاطاً يأخذ الدور.</p></div>
+<div class="stk"><span class="big" style="color: #0E8F78">3</span><h3>أخضر بمدة متغيّرة</h3><p>طابور أطول يعني أخضر أطول، ضمن حدّ أدنى وأقصى، وينتهي مبكراً إذا فرغ المسار.</p></div>
+<div class="stk"><span class="big" style="color: #C2410C">4</span><h3>انتقال آمن دائماً</h3><p>لا يُضاء أخضران معاً أبداً؛ كل تغيير يمرّ بالأصفر ثم بالأحمر للجميع.</p></div>
+</div>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 22px; border: 3px solid #1D0F3A; border-radius: 20px; background: #1D0F3A; box-shadow: 6px 6px 0 #FFD21F">
+<strong style="font-family: 'Lalezar', sans-serif; font-weight: 400; font-size: 24px; margin-left: 8px">قاعدة السلامة:</strong>
+<span class="chip" style="background: #19E68C">أخضر</span><span aria-hidden="true">←</span>
+<span class="chip" style="background: #FFD21F">أصفر 2 ث</span><span aria-hidden="true">←</span>
+<span class="chip" style="background: #FF3D8B">أحمر للجميع 1.5 ث</span><span aria-hidden="true">←</span>
+<span class="chip" style="background: #19E68C">أخضر للاتجاه التالي</span>
+<span style="font-size: 15px; color: #C9A6FF; margin-right: auto">التوقيتات مصغّرة لتناسب المجسّم التجريبي</span>
+</div>
+</div>
+</section>
+
+<section id="ambulance" style="padding: 96px 0; background: #FF3D8B; color: #1D0F3A; border-bottom: 4px solid #1D0F3A">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 44px">
+<div style="flex: 999 1 480px; min-width: 0">
+<span class="tag">المرحلة الثانية</span>
+<h2 class="h2">أولوية لسيارة الإسعاف، بلا مخاطرة</h2>
+<p style="font-size: 20px; line-height: 1.85; margin: 0 0 26px">كاميرا USB موصولة بـ Raspberry Pi تراقب الاتجاهات القادمة، وبرنامج رؤية حاسوبية يتعرّف على سيارة الإسعاف. لكن الإشارة لا تتحوّل إلى الأخضر فوراً، بل بعد إيقاف السير المتعارض بأمان.</p>
+<ol style="margin: 0; padding: 0 24px 0 0; display: flex; flex-direction: column; gap: 10px; font-size: 18px; line-height: 1.7; font-weight: 500">
+<li>الكاميرا تلتقط الصور، والـ Raspberry Pi يتعرّف على الإسعاف ويحدد اتجاهه.</li>
+<li>التأكيد من عدة صور متتالية لتجنّب الإنذار الكاذب.</li>
+<li>الـ Raspberry Pi يرسل طلب أولوية إلى Arduino.</li>
+<li>الاتجاه الأخضر الحالي: أصفر ثم أحمر، ثم أحمر للجميع لإخلاء التقاطع.</li>
+<li>أخضر لاتجاه الإسعاف حتى يعبر، ثم العودة للوضع الذكي.</li>
+</ol>
+</div>
+<div class="stk" style="flex: 1 1 300px; align-self: flex-start; background: #FFFAF0">
+<svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D0F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"></path><path d="M12 10v4M12 17h.01"></path></svg>
+<h3>ماذا لو تعطّلت الكاميرا؟</h3>
+<p>تستمر الإشارة بالعمل في الوضع الذكي العادي. الـ Raspberry Pi والكاميرا «عين» فقط ترسل رسالة، أما الأضواء فيتحكم بها Arduino وحده، لذلك لا يمكن أن يسبب عطل الكاميرا ضوءاً أخضر خاطئاً.</p>
+</div>
+</div>
+</section>
+
+<section id="numbers" style="padding: 96px 0; background: #1D0F3A; color: #FFFAF0">
+<div class="wrap">
+<span class="tag">الأرقام</span>
+<h2 class="h2" style="color: #FFFAF0">الفكرة مجرّبة في العالم</h2>
+<p class="lead" style="color: #E9DDFF">مدن طبّقت إشارات تتكيّف مع حركة السير أو تعطي الأولوية لسيارات الطوارئ، وقاست النتائج قبل وبعد.</p>
+<div class="row">
+<div class="stk" style="background: #FFD21F"><div class="big">26%</div><p style="font-weight: 700">انخفاض في زمن الرحلة</p><p style="font-size: 14px; margin-top: 8px">Surtrac، بيتسبرغ · 9 تقاطعات · 2012</p></div>
+<div class="stk" style="background: #19D3B4"><div class="big">40%</div><p style="font-weight: 700">انخفاض في وقت الانتظار</p><p style="font-size: 14px; margin-top: 8px">المصدر نفسه</p></div>
+<div class="stk" style="background: #C9A6FF"><div class="big">21%</div><p style="font-weight: 700">انخفاض متوقع في الانبعاثات</p><p style="font-size: 14px; margin-top: 8px">المصدر نفسه</p></div>
+<div class="stk" style="background: #FFD1E3"><div class="big">14–23%</div><p style="font-weight: 700">أسرع في وصول الطوارئ</p><p style="font-size: 14px; margin-top: 8px">دنفر · نحو 70 ثانية لكل رحلة</p></div>
+<div class="stk" style="background: #FF8A3C"><div class="big">90 ث</div><p style="font-weight: 700">متوسط التوفير لكل استجابة</p><p style="font-size: 14px; margin-top: 8px">مقاطعة سيمينول، فلوريدا</p></div>
+</div>
+<h2 class="h2" style="color: #FFD21F; margin-top: 76px">وفي فلسطين</h2>
+<p class="lead" style="color: #E9DDFF">أرقام الشرطة الفلسطينية لعام 2025. لا تعني أن الإشارات سبب الحوادث، لكنها تُظهر حجم الحركة والضغط على طرقنا.</p>
+<div class="row">
+<div class="stk"><div class="big" style="color: #5A2BE0">15,088</div><p style="font-weight: 700">حادث سير في 2025</p></div>
+<div class="stk"><div class="big" style="color: #5A2BE0">10,755</div><p style="font-weight: 700">إصابة، منها 168 خطيرة</p></div>
+<div class="stk"><div class="big" style="color: #5A2BE0">108</div><p style="font-weight: 700">وفيات، مقابل 111 في 2024</p></div>
+<div class="stk" style="background: #FFD21F"><div class="big" style="font-size: 38px">رام الله والبيرة</div><p style="font-weight: 700">الأعلى في الحوادث، تليها نابلس ثم الخليل</p></div>
+</div>
+<p style="margin: 30px 0 0; padding: 20px 22px; border: 3px dashed #C9A6FF; border-radius: 18px; font-size: 18px; line-height: 1.85">بحسب الهلال الأحمر الفلسطيني، تتأخر سيارات الإسعاف عند الحواجز نحو 15 دقيقة في المتوسط (2018). مشروعنا لا يحلّ ذلك، لكنه يوفّر كل ثانية ممكنة داخل المدن.</p>
+</div>
+</section>
+
+<section id="masar" style="padding: 96px 0; background: #FFF4D9; border-bottom: 4px solid #1D0F3A">
+<div class="wrap">
+<span class="tag" style="background: #19E68C">يعمل الآن · من تطوير الفريق</span>
+<h2 class="h2">تطبيق «مسار»: طريقك أقصر، وصولك أسرع</h2>
+<p class="lead">تطبيق ملاحة عربي لمحافظة رام الله والبيرة وقراها، على خريطة الطرق الحقيقية من OpenStreetMap. يقارن أقصر طريق، وأسرع طريق بدون زحمة، والطريق الذي ينصح به «مسار» حسب الزحمة، وقد يختار طريقاً أطول قليلاً إذا كان أسرع.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; margin-top: 44px; align-items: center">
+<div style="flex: 999 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div class="stk" style="flex: 1 1 220px; background: #FFD21F"><h3 style="margin-top: 0">ملاحة حيّة</h3><p>بالـ GPS مع تعليمات صوتية بالعربية، ويعيد حساب الطريق إذا خرجت عنه.</p></div>
+<div class="stk" style="flex: 1 1 220px; background: #19D3B4"><h3 style="margin-top: 0">بلاغات المواطنين</h3><p>زحمة، حادث، حاجز، طريق مسكّر، خطر على الطريق.</p></div>
+<div class="stk" style="flex: 1 1 220px; background: #C9A6FF"><h3 style="margin-top: 0">يعمل بدون إنترنت</h3><p>بالعربية والإنجليزية، على الموبايل والمتصفح.</p></div>
+<div class="stk" style="flex: 1 1 220px; background: #FFD1E3"><h3 style="margin-top: 0">محرك توجيه حقيقي</h3><p>خوارزمية A* ومعادلة زحمة على منحنى BPR، مع اختبارات آلية.</p></div>
+</div>
+<p style="margin: 0; padding: 16px 20px; border: 3px solid #1D0F3A; border-radius: 16px; background: #FFFFFF; font-size: 16px; line-height: 1.8"><strong>بصراحة:</strong> الزحمة في «مسار» اليوم محاكاة والأوقات تقديرية، وخريطة OpenStreetMap لا تعرف كل الحواجز والبوابات المغلقة.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a class="btn" href="https://masar-palestine.netlify.app/" target="_blank" rel="noopener" style="background: #FF3D8B; color: #1D0F3A">جرّب «مسار»</a>
+<a class="btn" href="https://github.com/Mohammad-Abulibdeh/MASAR" target="_blank" rel="noopener" style="background: #FFFFFF; color: #1D0F3A">الكود على GitHub</a>
+</div>
+</div>
+<div style="flex: 1 1 420px; display: flex; gap: 14px; justify-content: center; align-items: center">
+<img src="images/masar_home.jpg" alt="الشاشة الرئيسية في مسار" style="width: 31%; max-width: 170px; border: 4px solid #1D0F3A; border-radius: 22px; transform: rotate(4deg); box-shadow: 6px 6px 0 #1D0F3A">
+<img src="images/masar_route.jpg" alt="اقتراح المسار مع البدائل" style="width: 34%; max-width: 186px; border: 4px solid #1D0F3A; border-radius: 22px; box-shadow: 6px 6px 0 #1D0F3A">
+<img src="images/masar_drive.jpg" alt="الملاحة الحية" style="width: 31%; max-width: 170px; border: 4px solid #1D0F3A; border-radius: 22px; transform: rotate(-4deg); box-shadow: 6px 6px 0 #1D0F3A">
+</div>
+</div>
+<div style="margin-top: 52px; padding: 26px; border: 3px solid #1D0F3A; border-radius: 22px; background: #1D0F3A; color: #FFFAF0; box-shadow: 8px 8px 0 #FF3D8B">
+<h3 style="margin: 0 0 16px; font-family: 'Lalezar', sans-serif; font-weight: 400; font-size: 30px">كيف يكمّل المشروعان بعضهما؟</h3>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span class="chip" style="background: #FFD21F">الإشارة تقيس طول الطابور</span><span aria-hidden="true">←</span>
+<span class="chip" style="background: #19D3B4">Raspberry Pi يرسل القراءة عبر Wi-Fi</span><span aria-hidden="true">←</span>
+<span class="chip" style="background: #C9A6FF">«مسار» يستبدل الزحمة المحاكاة ببيانات حقيقية</span><span aria-hidden="true">←</span>
+<span class="chip" style="background: #19E68C">المواطن يتجنّب الأزمة قبل أن يصلها</span>
+</div>
+<p style="margin: 16px 0 0; font-size: 15px; color: #C9A6FF">هذا الربط هو خطوتنا القادمة، ونبدأه في البيئة التجريبية بتقاطعين أو ثلاثة.</p>
+</div>
+</div>
+</section>
+
+<section id="where" style="padding: 96px 0">
+<div class="wrap">
+<span class="tag">الاستخدام</span>
+<h2 class="h2">أين استُخدمت الفكرة، وأين يمكن أن نطبّقها؟</h2>
+<div class="row">
+<div class="stk"><span class="tag" style="background: #19E68C; font-size: 13px">طُبّق</span><h3>بيتسبرغ، الولايات المتحدة</h3><p>نظام Surtrac: كل إشارة تقرر توقيتها بنفسها حسب السيارات القادمة.</p></div>
+<div class="stk"><span class="tag" style="background: #19E68C; font-size: 13px">طُبّق</span><h3>دنفر وفلوريدا</h3><p>أنظمة تعطي الأخضر لسيارات الطوارئ عند اقترابها من التقاطع.</p></div>
+<div class="stk"><span class="tag" style="background: #FFD1E3; font-size: 13px">مقترح</span><h3>تقاطعات مدننا المزدحمة</h3><p>رام الله والبيرة ونابلس والخليل، حيث أعلى أعداد الحوادث.</p></div>
+<div class="stk"><span class="tag" style="background: #FFD1E3; font-size: 13px">مقترح</span><h3>الطرق المؤدية للمستشفيات</h3><p>أفضل مكان لتجربة ميزة الإسعاف أولاً: أثر مباشر على حياة الناس.</p></div>
+</div>
+</div>
+</section>
+
+<section id="compare" style="padding: 96px 0; background: #FFF4D9; border-top: 4px solid #1D0F3A; border-bottom: 4px solid #1D0F3A">
+<div class="wrap">
+<span class="tag">لماذا مشروعنا</span>
+<h2 class="h2">ما الذي يميّزنا؟</h2>
+<p class="lead">مقارنة بالإشارة التقليدية وبفكرة العدّ البسيط الشائعة في المشاريع المشابهة.</p>
+<div style="margin-top: 36px; overflow-x: auto; background: #FFFFFF; border: 3px solid #1D0F3A; border-radius: 22px; box-shadow: 8px 8px 0 #1D0F3A">
+<table style="width: 100%; min-width: 700px; border-collapse: collapse">
+<thead><tr style="background: #1D0F3A; color: #FFFAF0"><th>الميزة</th><th>توقيت ثابت</th><th>العدّ البسيط</th><th style="background: #FFD21F; color: #1D0F3A">مشروعنا</th></tr></thead>
+<tbody>
+<tr><td>يتكيّف مع عدد السيارات</td><td>لا</td><td>نعم</td><td style="background: #FFF4C2"><strong>نعم</strong></td></tr>
+<tr><td>يقيس طول الطابور فلا يتراكم خطأ العدّ</td><td>لا</td><td>لا</td><td style="background: #FFF4C2"><strong>نعم</strong></td></tr>
+<tr><td>لا يترك اتجاهاً هادئاً ينتظر بلا نهاية</td><td>نعم</td><td>غالباً لا</td><td style="background: #FFF4C2"><strong>نعم، بحدّ أقصى للانتظار</strong></td></tr>
+<tr><td>أحمر للجميع قبل كل أخضر</td><td>نعم</td><td>يختلف</td><td style="background: #FFF4C2"><strong>دائماً</strong></td></tr>
+<tr><td>أولوية لسيارة الإسعاف بالكاميرا</td><td>لا</td><td>نادراً</td><td style="background: #FFF4C2"><strong>نعم</strong></td></tr>
+<tr><td>يستمر بالعمل إذا تعطّلت الكاميرا</td><td>لا ينطبق</td><td>لا ينطبق</td><td style="background: #FFF4C2"><strong>نعم</strong></td></tr>
+<tr><td>يعمل بدون إنترنت</td><td>نعم</td><td>يختلف</td><td style="background: #FFF4C2"><strong>نعم</strong></td></tr>
+<tr><td>مرتبط بتطبيق ملاحة للمواطنين</td><td>لا</td><td>لا</td><td style="background: #FFF4C2"><strong>نعم، تطبيق «مسار»</strong></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section id="palestine" style="padding: 96px 0; background: #19D3B4; border-bottom: 4px solid #1D0F3A">
+<div class="wrap">
+<span class="tag" style="background: #FFFAF0">البيئة الفلسطينية</span>
+<h2 class="h2">لماذا يناسب فلسطين؟</h2>
+<div class="row">
+<div class="stk"><h3 style="margin-top: 0">قطع متوفرة ومنخفضة التكلفة</h3><p>Arduino و Raspberry Pi وكاميرا USB وحساسات IR، كلها متوفرة في السوق المحلي ولا تحتاج رخصاً مستوردة.</p></div>
+<div class="stk"><h3 style="margin-top: 0">لا يحتاج إنترنت</h3><p>القرار يُتخذ داخل الإشارة نفسها، فيستمر العمل عند ضعف الشبكة أو انقطاعها.</p></div>
+<div class="stk"><h3 style="margin-top: 0">استهلاك كهرباء منخفض</h3><p>يعمل على 5 فولت، ما يفتح الباب لتشغيله بلوح شمسي وبطارية عند انقطاع الكهرباء.</p></div>
+<div class="stk"><h3 style="margin-top: 0">مصمَّم لمدننا المزدحمة</h3><p>ذروة المدارس والأسواق تتغير من يوم لآخر، ولا يناسبها توقيت ثابت.</p></div>
+<div class="stk"><h3 style="margin-top: 0">كل دقيقة للإسعاف ثمينة</h3><p>عندما يطول طريق الإسعاف خارج المدن، يصبح توفير الوقت داخلها أهم.</p></div>
+<div class="stk"><h3 style="margin-top: 0">صُنع بأيدٍ فلسطينية</h3><p>صمّمه ونفّذه طلاب فلسطينيون، ويمكن صيانته وتطويره محلياً.</p></div>
+</div>
+</div>
+</section>
+
+<section id="faq" style="padding: 96px 0">
+<div class="wrap">
+<span class="tag">أسئلة المواطنين</span>
+<h2 class="h2">أسئلة شائعة</h2>
+<div style="display: flex; flex-direction: column; gap: 18px; margin-top: 32px; max-width: 900px">
+<div class="stk"><h3 style="margin-top: 0">هل النظام مركّب في شوارعنا الآن؟</h3><p>ليس بعد. النظام يعمل في بيئة عملية تجريبية على مجسّم تقاطع، والخطوة التالية تجربته على تقاطع حقيقي بالتعاون مع الجهات المختصة.</p></div>
+<div class="stk"><h3 style="margin-top: 0">إذا كنت وحدي في الشارع، هل سأنتظر طويلاً؟</h3><p>لا. لكل اتجاه حدّ أقصى للانتظار (30 ثانية في النموذج)، وبعده يأخذ دوره فوراً.</p></div>
+<div class="stk"><h3 style="margin-top: 0">هل يمكن أن يُضاء أخضران معاً؟</h3><p>لا. البرنامج يمرّ دائماً بالأصفر ثم بالأحمر للجميع قبل أي أخضر جديد.</p></div>
+<div class="stk"><h3 style="margin-top: 0">ماذا أفعل عندما تتغيّر الإشارة فجأة لسيارة إسعاف؟</h3><p>التزم بالإشارة كالمعتاد وأفسح الطريق؛ النظام يوقف الاتجاهات الأخرى أولاً ثم يفتح طريق الإسعاف.</p></div>
+</div>
+</div>
+</section>
+
+<section style="padding: 80px 0; background: #FFD21F; border-top: 4px solid #1D0F3A">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: center">
+<div>
+<h2 class="h2" style="margin-top: 0">فريق المشروع</h2>
+<p style="margin: 0; font-family: 'Lalezar', sans-serif; font-size: clamp(26px, 3vw, 36px); line-height: 1.5">محمد سلاح · أحمد خليف · محمد أبو لبدة</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.8">[اسم المدرسة] · [المشرف]</p>
+</div>
+<a class="btn" href="mailto:[البريد الإلكتروني]" style="background: #1D0F3A; color: #FFD21F">تواصل معنا</a>
+</div>
+</section>
+
+<footer style="padding: 44px 0; background: #1D0F3A; color: #C9A6FF">
+<div class="wrap">
+<p style="margin: 0 0 16px; padding: 14px 18px; border: 2px solid #19D3B4; border-radius: 14px; font-size: 16px; line-height: 1.8; color: #FFFAF0">ملاحظة: جميع نتائج المشروع ناتجة عن بيئة عملية تجريبية (مجسّم ومحاكاة)، وليست من تطبيق على أرض الواقع.</p>
+<p style="margin: 0 0 12px; font-size: 16px; font-weight: 700; color: #FFFAF0">المصادر</p>
+<ul style="margin: 0; padding: 0 20px 0 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.7">
+<li><a href="https://www.cmu.edu/piper/news/archives/2012/october/smart-signals.html" style="color: #FFD21F">جامعة كارنيغي ميلون، نتائج تجربة Surtrac (2012)</a></li>
+<li><a href="https://www.itskrs.its.dot.gov/2001-b00226" style="color: #FFD21F">وزارة النقل الأمريكية، أولوية الطوارئ في دنفر</a></li>
+<li><a href="https://www.itskrs.its.dot.gov/2025-b01994" style="color: #FFD21F">وزارة النقل الأمريكية، أولوية الطوارئ في مقاطعة سيمينول (2025)</a></li>
+<li><a href="https://alquds.com/ar/posts/235738" style="color: #FFD21F">صحيفة القدس، إحصاءات الشرطة الفلسطينية لحوادث 2025</a></li>
+<li><a href="https://github.com/Mohammad-Abulibdeh/MASAR" style="color: #FFD21F">تطبيق «مسار»، المستودع على GitHub</a></li>
+<li><a href="https://www.aljazeera.com/features/2018/1/10/the-paramedics-of-jerusalem" style="color: #FFD21F">الجزيرة، بيانات الهلال الأحمر الفلسطيني عن تأخير الإسعاف (2018)</a></li>
+</ul>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
